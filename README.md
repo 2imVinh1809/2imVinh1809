@@ -15,9 +15,9 @@
 ### 👨‍💻 About Me
 
 - 🎓 **Major:** Software Engineering (*Công Nghệ Phần Mềm*)
-- 💻 **Focus:** Full-Stack Web Development — building responsive UIs & reliable server-side logic
-- 🛠️ **Core Stack:** `HTML5` · `CSS3` · `JavaScript` · `Java` · `PHP`
-- 🌱 **Currently:** Developing web & service-oriented applications and growing my open-source portfolio
+- 💻 **Focus:** Full-Stack Web Development — building responsive UIs & scalable server-side systems
+- 🛠️ **Core Stack:** `HTML5` · `CSS3` · `JavaScript` · `Angular` · `PHP` · `Java` · `Spring Framework` · `Node.js` · `MVC`
+- 🌱 **Currently:** Developing web & service-oriented applications with clean MVC architecture
 - 📫 **Email:** [vinhvipz764@gmail.com](mailto:vinhvipz764@gmail.com)
 
 ---
@@ -26,15 +26,15 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="220">
+    <td align="center" width="240">
       <b>Front-end</b><br><br>
-      <img src="https://skillicons.dev/icons?i=html,css,js" alt="Frontend Skills" /><br>
-      <sub>HTML5 · CSS3 · JavaScript</sub>
+      <img src="https://skillicons.dev/icons?i=html,css,js,angular" alt="Frontend Skills" /><br>
+      <sub>HTML5 · CSS3 · JavaScript · Angular</sub>
     </td>
-    <td align="center" width="220">
-      <b>Back-end</b><br><br>
-      <img src="https://skillicons.dev/icons?i=php,java" alt="Backend Skills" /><br>
-      <sub>PHP · Java</sub>
+    <td align="center" width="240">
+      <b>Back-end &amp; Architecture</b><br><br>
+      <img src="https://skillicons.dev/icons?i=php,java,nodejs,spring" alt="Backend Skills" /><br>
+      <sub>PHP · Java · Node.js · Spring Framework · MVC</sub>
     </td>
     <td align="center" width="220">
       <b>Tools &amp; Workflow</b><br><br>
@@ -46,12 +46,13 @@
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 All Projects
 
-| Project | Description | Link |
-| :--- | :--- | :---: |
-| **PharmacyManagement** | Pharmacy & drug inventory system with batch/expiry tracking, e-prescriptions, FEFO auto-deduction, low-stock & expiry alerts, and import–export–stock reports. | [View Repo](https://github.com/2imVinh1809/PharmacyManagement) |
-| **Lap** | Service-Oriented Architecture (SOA) lab exercises and implementations. | [View Repo](https://github.com/2imVinh1809/Lap) |
+| Project | Description | Visibility | Link |
+| :--- | :--- | :---: | :---: |
+| **PharmacyManagement** | Pharmacy & medical inventory management system with batch/expiry tracking, e-prescriptions, FEFO auto-deduction, stock/expiry alerts, and import–export–inventory reports. | `Public` | [View Repo](https://github.com/2imVinh1809/PharmacyManagement) |
+| **Student-Grading-Management-System** | Student grading and academic score management web/application system. | `Private` | [Repository](https://github.com/2imVinh1809/Student-Grading-Management-System) |
+| **Lap** | Service-Oriented Architecture (SOA) lab exercises and implementations. | `Public` | [View Repo](https://github.com/2imVinh1809/Lap) |
 
 <p align="center">
   <a href="https://github.com/2imVinh1809?tab=repositories">
@@ -64,8 +65,12 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=2imVinh1809&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2imVinh1809&layout=compact&theme=tokyonight&hide_border=true&title_color=38BDF8" alt="Top Languages" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Summary Details" />
+</p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos Per Language" />
 </p>
 
 <p align="center">
