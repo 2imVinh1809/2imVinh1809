@@ -23,7 +23,7 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: main
           TIME_ZONE: Asia/Ho_Chi_Minh
-          THEME: tokyonight
+          THEME: default
           ANIMATION: stagger
           DURATION: "1.2"
           NAME: Nguyen Le Quang Vinh
