@@ -6,7 +6,7 @@
 <!-- Telemetry Typing HUD -->
 <p align="center">
   <a href="https://github.com/2imVinh1809">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=850&color=F59E0B&center=true&vCenter=true&width=700&lines=%F0%9F%8F%8E%EF%B8%8F+DRIVER%3A+NGUYEN+LE+QUANG+VINH+%E2%80%A2+%232imVinh1809;%E2%9A%A1+V12+POWERTRAIN%3A+ANGULAR+%E2%80%A2+NODE.JS+%E2%80%A2+SPRING+%E2%80%A2+PHP+%E2%80%A2+JAVA;%F0%9F%8F%81+CORSA+MODE%3A+CLEAN+MVC+ARCHITECTURE+%26+FULL-STACK+WEB;%F0%9F%94%A5+FULL+THROTTLE+%E2%80%A2+OPEN+TO+TECH+COLLABORATIONS!" alt="Telemetry Typing HUD" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=850&color=F59E0B&center=true&vCenter=true&width=700&lines=%F0%9F%8F%8E%EF%B8%8F+DRIVER%3A+NGUYEN+LE+QUANG+VINH+%E2%80%A2+%232imVinh1809;%E2%9A%A1+POWERTRAIN%3A+ANGULAR+%E2%80%A2+NODE.JS+%E2%80%A2+SPRING+%E2%80%A2+PHP+%E2%80%A2+JAVA;%F0%9F%8F%81+CORSA+MODE%3A+CLEAN+MVC+ARCHITECTURE+%26+FULL-STACK+WEB;%F0%9F%94%A5+FULL+THROTTLE+%E2%80%A2+OPEN+TO+TECH+COLLABORATIONS!" alt="Telemetry Typing HUD" />
   </a>
 </p>
 
@@ -45,7 +45,7 @@
       <sub><b>HTML5 · CSS3 · JavaScript · Angular</b></sub>
     </td>
     <td align="center" width="280">
-      <b>🔥&amp; Gearbox</b><br>
+      <b>🔥 Engine &amp; Architecture</b><br>
       <sub><i>Back-end &amp; Architecture</i></sub><br><br>
       <img src="https://skillicons.dev/icons?i=php,java,nodejs,spring&theme=light" alt="Backend Skills" /><br><br>
       <img src="https://img.shields.io/badge/ARCHITECTURE-MVC_PATTERN-F59E0B?style=flat-square&logoColor=0B101D" alt="MVC Pattern" /><br>
@@ -81,10 +81,10 @@
 
 ---
 
-### 🔥 (GitHub Analytics)
+### 📊 Corsa Performance Telemetry (GitHub Analytics)
 
 <p align="center">
-  <img width="100%" src="./assets/lambo-engine-analytics.svg" alt="Lamborghini V12 Engine GitHub Telemetry" />
+  <img width="100%" src="./assets/lambo-engine-analytics.svg" alt="Corsa Performance Telemetry - GitHub Analytics" />
 </p>
 
 <p align="center">
