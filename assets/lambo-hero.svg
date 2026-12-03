@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-label="Nguyen Le Quang Vinh - Lamborghini Motorsport Hero">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B101D"/>
+      <stop offset="50%" stop-color="#151E32"/>
+      <stop offset="100%" stop-color="#0B101D"/>
+    </linearGradient>
+    <linearGradient id="lamboGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE600"/>
+      <stop offset="50%" stop-color="#FF9900"/>
+      <stop offset="100%" stop-color="#FF1E2D"/>
+    </linearGradient>
+    <linearGradient id="brightWhiteGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FFF4B8"/>
+      <stop offset="100%" stop-color="#FFD400"/>
+    </linearGradient>
+    <linearGradient id="cyanAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="carbonHex" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M12 0 L24 6 L24 18 L12 24 L0 18 L0 6 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="glowGold" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowBright" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="heroClip">
+      <rect x="2" y="2" width="876" height="226" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .streak {
+      stroke-dasharray: 120 760;
+      animation: speedStreak 2.6s linear infinite;
+    }
+    .streak2 {
+      stroke-dasharray: 90 790;
+      animation: speedStreak 3.2s linear infinite reverse;
+    }
+    .drl {
+      animation: drlPulse 2.2s ease-in-out infinite;
+    }
+    .revBar {
+      animation: revShift 2.8s ease-in-out infinite;
+      transform-origin: 440px 214px;
+    }
+    .titleGlow {
+      animation: titleFade 1.1s ease-out both;
+    }
+    @keyframes speedStreak {
+      from { stroke-dashoffset: 880; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes drlPulse {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    @keyframes revShift {
+      0%, 100% { transform: scaleX(0.78); }
+      50% { transform: scaleX(1); }
+    }
+    @keyframes titleFade {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Base & Carbon Honeycomb -->
+    <rect x="2" y="2" width="876" height="226" rx="18" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="876" height="226" rx="18" fill="url(#carbonHex)"/>
+
+    <!-- Diagonal Livery Racing Stripes -->
+    <polygon points="0,230 140,0 175,0 35,230" fill="#FFD400" fill-opacity="0.10"/>
+    <polygon points="48,230 188,0 202,0 62,230" fill="#FF1E2D" fill-opacity="0.12"/>
+    <polygon points="705,230 845,0 880,0 740,230" fill="#FFD400" fill-opacity="0.10"/>
+    <polygon points="678,230 818,0 832,0 692,230" fill="#00F0FF" fill-opacity="0.10"/>
+
+    <!-- Top & Bottom Animated Speed Streaks -->
+    <line x1="20" y1="12" x2="860" y2="12" stroke="#1E293B" stroke-width="2"/>
+    <line class="streak" x1="20" y1="12" x2="860" y2="12" stroke="url(#lamboGold)" stroke-width="3" stroke-linecap="round" filter="url(#glowGold)"/>
+    <line x1="20" y1="218" x2="860" y2="218" stroke="#1E293B" stroke-width="2"/>
+    <line class="streak2" x1="20" y1="218" x2="860" y2="218" stroke="url(#cyanAccent)" stroke-width="3" stroke-linecap="round" filter="url(#glowGold)"/>
+
+    <!-- Left Lamborghini Y-Signature DRL Headlight -->
+    <g class="drl" filter="url(#glowBright)">
+      <path d="M 32 72 L 94 115 L 32 158" fill="none" stroke="#FFE600" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 94 115 L 152 115" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 32 72 L 94 115 L 32 158 M 94 115 L 152 115" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Right Lamborghini Y-Signature DRL Headlight -->
+    <g class="drl" filter="url(#glowBright)">
+      <path d="M 848 72 L 786 115 L 848 158" fill="none" stroke="#FFE600" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 786 115 L 728 115" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 848 72 L 786 115 L 848 158 M 786 115 L 728 115" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Center Championship Typography -->
+    <g class="titleGlow">
+      <rect x="255" y="28" width="370" height="26" rx="13" fill="#FFD400" fill-opacity="0.14" stroke="#FFD400" stroke-width="1.2"/>
+      <text x="440" y="45" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="2.2" fill="#FFE600">
+        CORSA EDITION  •  DRIVER #2imVinh1809
+      </text>
+
+      <text x="440" y="106" text-anchor="middle" font-family="'Segoe UI', 'Arial Black', Impact, sans-serif" font-size="38" font-weight="900" letter-spacing="2.5" fill="url(#brightWhiteGold)" filter="url(#glowGold)">
+        NGUYEN LE QUANG VINH
+      </text>
+
+      <text x="440" y="139" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="2.4" fill="#38BDF8">
+        SOFTWARE ENGINEERING  ⚡  FULL-STACK WEB POWERTRAIN
+      </text>
+
+      <rect x="178" y="158" width="524" height="32" rx="8" fill="#0F172A" fill-opacity="0.88" stroke="#334155" stroke-width="1"/>
+      <text x="440" y="179" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" letter-spacing="1" fill="#F8FAFC">
+        ANGULAR  •  NODE.JS  •  SPRING FRAMEWORK  •  MVC  •  PHP  •  JAVA
+      </text>
+    </g>
+
+    <!-- Bottom Rev Shift Light Bar -->
+    <rect class="revBar" x="270" y="210" width="340" height="4" rx="2" fill="url(#lamboGold)" filter="url(#glowGold)"/>
+  </g>
+
+  <!-- Outer Glowing Frame -->
+  <rect x="2" y="2" width="876" height="226" rx="18" fill="none" stroke="url(#lamboGold)" stroke-width="2.5"/>
+</svg>
