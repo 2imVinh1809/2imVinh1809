@@ -1,6 +1,6 @@
 <!-- Lamborghini Motorsport Animated Hero Banner -->
 <p align="center">
-  <img width="100%" src="./assets/lambo-hero.svg" alt="Nguyen Le Quang Vinh - Lamborghini Motorsport Edition" />
+  <img width="100%" src="./assets/lambo-hero.svg" alt="Nguyen Le Quang Vinh " />
 </p>
 
 <!-- Telemetry Typing HUD -->
