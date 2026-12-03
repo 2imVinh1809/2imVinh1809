@@ -45,7 +45,7 @@
       <sub><b>HTML5 · CSS3 · JavaScript · Angular</b></sub>
     </td>
     <td align="center" width="280">
-      <b>🔥 V12 Engine &amp; Gearbox</b><br>
+      <b>🔥&amp; Gearbox</b><br>
       <sub><i>Back-end &amp; Architecture</i></sub><br><br>
       <img src="https://skillicons.dev/icons?i=php,java,nodejs,spring&theme=light" alt="Backend Skills" /><br><br>
       <img src="https://img.shields.io/badge/ARCHITECTURE-MVC_PATTERN-F59E0B?style=flat-square&logoColor=0B101D" alt="MVC Pattern" /><br>
@@ -81,7 +81,7 @@
 
 ---
 
-### 🔥(GitHub Analytics)
+### 🔥 (GitHub Analytics)
 
 <p align="center">
   <img width="100%" src="./assets/lambo-engine-analytics.svg" alt="Lamborghini V12 Engine GitHub Telemetry" />
