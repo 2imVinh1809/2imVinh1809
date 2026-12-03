@@ -72,8 +72,6 @@
   <img src="https://streak-stats.demolab.com?user=2imVinh1809&theme=tokyonight&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </p>
 
-<!--
-  Smooth Contribution Snake Animation (activated after Generate Snake workflow runs):
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/2imVinh1809/2imVinh1809/output/github-snake-dark.svg" />
@@ -81,7 +79,6 @@
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/2imVinh1809/2imVinh1809/output/github-snake.svg" />
   </picture>
 </p>
--->
 
 ---
 
