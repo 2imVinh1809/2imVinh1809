@@ -81,7 +81,7 @@
 
 ---
 
-### 🔥 Lamborghini V12 Engine Telemetry (GitHub Analytics)
+### 🔥(GitHub Analytics)
 
 <p align="center">
   <img width="100%" src="./assets/lambo-engine-analytics.svg" alt="Lamborghini V12 Engine GitHub Telemetry" />
