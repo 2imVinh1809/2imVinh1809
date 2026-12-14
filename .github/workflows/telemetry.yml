@@ -1,4 +1,4 @@
-name: Update Motorsport Telemetry
+name: Update Engineering Analytics
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  telemetry:
+  analytics:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,18 +18,18 @@ jobs:
         with:
           python-version: "3.13"
 
-      - name: Generate Motorsport Telemetry SVG
+      - name: Generate Engineering Analytics SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: python .github/scripts/generate_lambo_telemetry.py
+        run: python .github/scripts/generate_telemetry.py
 
-      - name: Commit updated telemetry SVG
+      - name: Commit updated analytics SVG
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/lambo-engine-analytics.svg
+          git add assets/engineering-analytics.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update motorsport telemetry SVG"
+            git commit -m "chore: update engineering analytics SVG"
             git push
           fi

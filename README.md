@@ -1,60 +1,61 @@
-<!-- Lamborghini Motorsport Animated Hero Banner -->
+<!-- Bright Glassmorphic Hero Banner -->
 <p align="center">
-  <img width="100%" src="./assets/lambo-hero.svg" alt="Nguyen Le Quang Vinh " />
+  <img width="100%" src="./assets/hero-banner.svg" alt="Nguyen Le Quang Vinh - Software Engineering & Full-Stack Web Developer" />
 </p>
 
-<!-- Telemetry Typing HUD -->
+<!-- Smooth Animated Role Summary -->
 <p align="center">
   <a href="https://github.com/2imVinh1809">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2500&pause=850&color=F59E0B&center=true&vCenter=true&width=700&lines=%F0%9F%8F%8E%EF%B8%8F+DRIVER%3A+NGUYEN+LE+QUANG+VINH+%E2%80%A2+%232imVinh1809;%E2%9A%A1+POWERTRAIN%3A+ANGULAR+%E2%80%A2+NODE.JS+%E2%80%A2+SPRING+%E2%80%A2+PHP+%E2%80%A2+JAVA;%F0%9F%8F%81+CORSA+MODE%3A+CLEAN+MVC+ARCHITECTURE+%26+FULL-STACK+WEB;%F0%9F%94%A5+FULL+THROTTLE+%E2%80%A2+OPEN+TO+TECH+COLLABORATIONS!" alt="Telemetry Typing HUD" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Software+Engineering+%E2%80%A2+Full-Stack+Web+Developer;Angular+%E2%80%A2+Node.js+%E2%80%A2+Spring+Framework+%E2%80%A2+PHP+%E2%80%A2+Java;Clean+MVC+Architecture+%E2%80%A2+Scalable+Web+Systems;Open+to+Internships+%26+Junior+Engineering+Roles" alt="Developer Headline" />
   </a>
 </p>
 
-<!-- Pit-Lane Status & Live Telemetry Pills -->
+<!-- Recruiter Action Bar -->
 <p align="center">
-  <img src="https://img.shields.io/badge/DRIVE_MODE-CORSA-EAB308?style=for-the-badge&logo=lamborghini&logoColor=0B101D" alt="Corsa Mode" />
-  <img src="https://img.shields.io/badge/CLASS-FULL--STACK_WEB-EF4444?style=for-the-badge&logo=speedtest&logoColor=white" alt="Full-Stack Web" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-10B981?style=for-the-badge" alt="Open to Opportunities" />
   <a href="mailto:vinhvipz764@gmail.com">
-    <img src="https://img.shields.io/badge/PIT_RADIO-EMAIL_ME-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
+    <img src="https://img.shields.io/badge/CONTACT-vinhvipz764%40gmail.com-EA580C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=2imVinh1809&label=LAP%20VIEWS&color=f59e0b&style=for-the-badge" alt="Profile Lap Views" />
+  <a href="https://github.com/2imVinh1809?tab=repositories">
+    <img src="https://img.shields.io/badge/PORTFOLIO-ALL_REPOSITORIES-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=2imVinh1809&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-### 🏎️ Driver Briefing
+### Professional Summary
 
-> 🏁 **"Engineered for speed, precision, and endurance — building responsive front-ends and high-torque back-end systems with clean MVC architecture."**
+> **"Software Engineering builder focused on shipping reliable, maintainable full-stack web applications — bridging responsive front-end interfaces with structured MVC and service-oriented back-ends."**
 
-- 🪪 **Chassis (Major):** Software Engineering (*Công Nghệ Phần Mềm*)
-- ⚡ **Powertrain (Focus):** Full-Stack Web Development (Front-end & Back-end)
-- ⚙️ **Drivetrain (Core Stack):** `HTML5` · `CSS3` · `JavaScript` · `Angular` · `PHP` · `Java` · `Spring Framework` · `Node.js` · `MVC`
-- 🔥 **Racing Philosophy:** High-performance UI, clean modular architecture, and reliable shipping
-- 📡 **Pit Radio (Email):** [vinhvipz764@gmail.com](mailto:vinhvipz764@gmail.com)
+- **Major:** Software Engineering (*Công Nghệ Phần Mềm*)
+- **Target Roles:** Full-Stack Web Developer · Front-End Developer (Angular) · Back-End Developer (Java / Spring / Node.js / PHP)
+- **Core Competencies:** Front-end component UI, RESTful back-end services, MVC & SOA architecture, relational database workflows, and collaborative Git workflows
+- **Direct Email:** [vinhvipz764@gmail.com](mailto:vinhvipz764@gmail.com)
 
 ---
 
-### ⚙️ Powertrain &amp; Spec Sheet
+### Technical Skills Matrix
 
 <table align="center">
   <tr>
-    <td align="center" width="250">
-      <b>🏎️ Aerodynamics &amp; Cockpit</b><br>
-      <sub><i>Front-end Interface</i></sub><br><br>
-      <img src="https://skillicons.dev/icons?i=html,css,js,angular&theme=light" alt="Frontend Skills" /><br><br>
+    <td align="center" width="260">
+      <b>Front-End Engineering</b><br>
+      <sub><i>UI &amp; Client Architecture</i></sub><br><br>
+      <img src="https://skillicons.dev/icons?i=html,css,js,angular&theme=light" alt="Front-End Technologies" /><br><br>
       <sub><b>HTML5 · CSS3 · JavaScript · Angular</b></sub>
     </td>
-    <td align="center" width="280">
-      <b>🔥 Engine &amp; Architecture</b><br>
-      <sub><i>Back-end &amp; Architecture</i></sub><br><br>
-      <img src="https://skillicons.dev/icons?i=php,java,nodejs,spring&theme=light" alt="Backend Skills" /><br><br>
-      <img src="https://img.shields.io/badge/ARCHITECTURE-MVC_PATTERN-F59E0B?style=flat-square&logoColor=0B101D" alt="MVC Pattern" /><br>
-      <sub><b>PHP · Java · Node.js · Spring Framework · MVC</b></sub>
+    <td align="center" width="290">
+      <b>Back-End &amp; Architecture</b><br>
+      <sub><i>Server Logic &amp; Design Patterns</i></sub><br><br>
+      <img src="https://skillicons.dev/icons?i=java,spring,nodejs,php&theme=light" alt="Back-End Technologies" /><br><br>
+      <img src="https://img.shields.io/badge/Pattern-MVC_%26_SOA-2563EB?style=flat-square" alt="MVC and SOA" /><br>
+      <sub><b>Java · Spring Framework · Node.js · PHP · MVC</b></sub>
     </td>
-    <td align="center" width="220">
-      <b>🔧 Pit Crew &amp; Telemetry</b><br>
-      <sub><i>Workflow &amp; Dev Tools</i></sub><br><br>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Tools" /><br><br>
+    <td align="center" width="230">
+      <b>Tooling &amp; Workflow</b><br>
+      <sub><i>Version Control &amp; IDE</i></sub><br><br>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Developer Tools" /><br><br>
       <sub><b>Git · GitHub · VS Code</b></sub>
     </td>
   </tr>
@@ -62,58 +63,52 @@
 
 ---
 
-### 🏁 Motorsport Garage &amp; Track Builds
+### Featured &amp; Collaborative Projects
 
-| Machine / Project | Spec &amp; Role | Stack | Status | Launch |
+| Project | Scope &amp; Highlights | Tech Stack | Role / Visibility | Repository |
 | :--- | :--- | :---: | :---: | :---: |
-| **⚡ SOA_LAP_** | Service-Oriented Architecture (SOA) lab exercises and service builds. | `SOA` | ![Public](https://img.shields.io/badge/Public-22C55E?style=flat-square) | [![Inspect](https://img.shields.io/badge/Inspect-EAB308?style=for-the-badge&logo=github&logoColor=0B101D)](https://github.com/2imVinh1809/SOA_LAP_) |
-| **🏠 Find-accommodation-in-Quy-Nhon** | Accommodation search &amp; listing web platform for Quy Nhon City. | `PHP · CSS` | ![Public](https://img.shields.io/badge/Team_Public-22C55E?style=flat-square) | [![Inspect](https://img.shields.io/badge/Inspect-EAB308?style=for-the-badge&logo=github&logoColor=0B101D)](https://github.com/KHANHSKY0808/Find-accommodation-in-Quy-Nhon) |
-| **✈️ Anh Em 77 Travel (kha-)** | Tourism &amp; travel support web platform (`WEB - HỖ TRỢ DU LỊCH`). | `PHP · JS · CSS` | ![Public](https://img.shields.io/badge/Team_Public-22C55E?style=flat-square) | [![Inspect](https://img.shields.io/badge/Inspect-EAB308?style=for-the-badge&logo=github&logoColor=0B101D)](https://github.com/nguyenngocthanhkha/kha-) |
-| **🎓 Student-Grading-Management-System** | Full-stack student grading &amp; academic score management system. | `C# · TS · HTML` | ![Public](https://img.shields.io/badge/Team_Public-22C55E?style=flat-square) | [![Inspect](https://img.shields.io/badge/Inspect-EAB308?style=for-the-badge&logo=github&logoColor=0B101D)](https://github.com/uyentrang247/Student-Grading-Management-System) |
-| **🐳 CUOIKYN4** | Containerized PHP / Blade web application project. | `PHP · Blade · Docker` | ![Public](https://img.shields.io/badge/Team_Public-22C55E?style=flat-square) | [![Inspect](https://img.shields.io/badge/Inspect-EAB308?style=for-the-badge&logo=github&logoColor=0B101D)](https://github.com/voloc808-cloud/CUOIKYN4) |
-| **🔒 Student-Grading-Management-System** | Personal grading management mirror &amp; development workspace. | `Private` | ![Private](https://img.shields.io/badge/Private-F59E0B?style=flat-square) | [![Private](https://img.shields.io/badge/Private-475569?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2imVinh1809/Student-Grading-Management-System) |
-
-<p align="center">
-  <a href="https://github.com/2imVinh1809?tab=repositories">
-    <img src="https://img.shields.io/badge/OPEN_FULL_GARAGE_(ALL_REPOS)-EF4444?style=for-the-badge&logo=github&logoColor=white" alt="Open Full Garage" />
-  </a>
-</p>
+| **Student-Grading-Management-System** | Full-stack academic grading and student score management web application. | `C# · TypeScript · HTML · CSS` | ![Team Public](https://img.shields.io/badge/Team_Public-10B981?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uyentrang247/Student-Grading-Management-System) |
+| **Find-accommodation-in-Quy-Nhon** | Location-based room &amp; accommodation search platform for Quy Nhon City. | `PHP · CSS` | ![Team Public](https://img.shields.io/badge/Team_Public-10B981?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KHANHSKY0808/Find-accommodation-in-Quy-Nhon) |
+| **Web Du Lich — Anh Em 77 (`kha-`)** | Tourism &amp; travel information web platform built in team collaboration. | `PHP · JavaScript · CSS` | ![Team Public](https://img.shields.io/badge/Team_Public-10B981?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nguyenngocthanhkha/kha-) |
+| **CUOIKYN4** | Containerized PHP &amp; Blade web application project. | `PHP · Blade · Docker` | ![Team Public](https://img.shields.io/badge/Team_Public-10B981?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/voloc808-cloud/CUOIKYN4) |
+| **SOA_LAP_** | Service-Oriented Architecture (SOA) labs and service integration exercises. | `SOA` | ![Personal Public](https://img.shields.io/badge/Public-0EA5E9?style=flat-square) | [![View Code](https://img.shields.io/badge/View_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2imVinh1809/SOA_LAP_) |
+| **Student-Grading-Management-System** | Personal grading management mirror &amp; development workspace. | `Workspace` | ![Private](https://img.shields.io/badge/Private-64748B?style=flat-square) | [![Private](https://img.shields.io/badge/Private-475569?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2imVinh1809/Student-Grading-Management-System) |
 
 ---
 
-### 📊 Corsa Performance Telemetry (GitHub Analytics)
+### Engineering Analytics &amp; Consistency
 
 <p align="center">
-  <img width="100%" src="./assets/lambo-engine-analytics.svg" alt="Corsa Performance Telemetry - GitHub Analytics" />
+  <img width="100%" src="./assets/engineering-analytics.svg" alt="Engineering Metrics and GitHub Activity Overview" />
 </p>
 
 <p align="center">
-  <img height="185" src="https://streak-stats.demolab.com?user=2imVinh1809&background=FFFFFF&border=F59E0B&stroke=E2E8F0&ring=EAB308&fire=EF4444&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=D97706&sideLabels=334155&dates=64748B&border_radius=14" alt="Motorsport Streak Telemetry" />
-  <img height="185" src="./profile-summary-card-output/default/1-repos-per-language.svg" alt="Repos Per Language" />
+  <img height="185" src="https://streak-stats.demolab.com?user=2imVinh1809&background=FFFFFF&border=CBD5E1&stroke=E2E8F0&ring=2563EB&fire=EA580C&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=2563EB&sideLabels=475569&dates=64748B&border_radius=12" alt="GitHub Contribution Streak" />
+  <img height="185" src="./profile-summary-card-output/default/1-repos-per-language.svg" alt="Repositories Per Language" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/2imVinh1809/2imVinh1809/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/2imVinh1809/2imVinh1809/output/github-snake.svg" />
-    <img alt="Circuit Lap Contribution Snake" src="https://raw.githubusercontent.com/2imVinh1809/2imVinh1809/output/github-snake.svg" />
+    <img alt="Contribution Activity Graph" src="https://raw.githubusercontent.com/2imVinh1809/2imVinh1809/output/github-snake.svg" />
   </picture>
 </p>
 
 ---
 
-### 🏁 Pit Stop &amp; Connect
+### Let's Connect
 
 <p align="center">
   <a href="mailto:vinhvipz764@gmail.com">
-    <img src="https://img.shields.io/badge/PIT_RADIO-vinhvipz764%40gmail.com-EF4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email_Me-vinhvipz764%40gmail.com-EA580C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/2imVinh1809">
-    <img src="https://img.shields.io/badge/GARAGE-2imVinh1809-EAB308?style=for-the-badge&logo=github&logoColor=0B101D" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-2imVinh1809-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
-<!-- Lamborghini Corsa Wave Footer -->
+<!-- Clean Modern Accent Footer -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FACC15,50:F97316,100:EF4444&height=115&section=footer" alt="Motorsport Footer Wave" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0EA5E9,100:EA580C&height=95&section=footer" alt="Footer Accent" />
 </p>

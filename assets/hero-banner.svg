@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Nguyen Le Quang Vinh - Software Engineering and Full-Stack Web Developer">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#FFF7ED"/>
+    </linearGradient>
+    <radialGradient id="blueOrb" cx="20%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orangeOrb" cx="85%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <pattern id="archGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="0.8"/>
+    </pattern>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <clipPath id="heroClip">
+      <rect x="2" y="2" width="876" height="236" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .beamMove {
+      stroke-dasharray: 220 660;
+      animation: beamSlide 4s linear infinite;
+    }
+    .floatPanel {
+      animation: gentleFloat 4.5s ease-in-out infinite;
+    }
+    .statusPulse {
+      animation: dotPulse 2s ease-in-out infinite;
+    }
+    .fadeUp {
+      animation: revealUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes beamSlide {
+      from { stroke-dashoffset: 880; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+    @keyframes revealUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .beamMove, .floatPanel, .statusPulse, .fadeUp {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Bright Glassmorphic Canvas -->
+    <rect x="2" y="2" width="876" height="236" rx="18" fill="url(#heroBg)"/>
+    <rect x="2" y="2" width="876" height="236" rx="18" fill="url(#archGrid)"/>
+    <rect x="2" y="2" width="876" height="236" rx="18" fill="url(#blueOrb)"/>
+    <rect x="2" y="2" width="876" height="236" rx="18" fill="url(#orangeOrb)"/>
+
+    <!-- Top Accent Rail & Animated Beam -->
+    <rect x="2" y="2" width="876" height="5" fill="#E2E8F0"/>
+    <line class="beamMove" x1="2" y1="4.5" x2="878" y2="4.5" stroke="url(#accentBeam)" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Left Content Block -->
+    <g class="fadeUp">
+      <!-- Availability Pill -->
+      <rect x="36" y="28" width="286" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <circle class="statusPulse" cx="52" cy="41" r="4.5" fill="#10B981"/>
+      <text x="65" y="45" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.6" fill="#0F172A">
+        OPEN TO INTERNSHIP &amp; FULL-STACK ROLES
+      </text>
+
+      <!-- Name & Title -->
+      <text x="36" y="96" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="-0.5" fill="#0F172A">
+        Nguyen Le Quang Vinh
+      </text>
+      <text x="36" y="125" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#2563EB">
+        Software Engineering  <tspan fill="#94A3B8">|</tspan>  <tspan fill="#EA580C">Full-Stack Web Developer</tspan>
+      </text>
+
+      <!-- Value Proposition -->
+      <text x="36" y="153" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#475569">
+        Building scalable, clean-architecture web applications across front-end and back-end.
+      </text>
+
+      <!-- Core Stack Pills -->
+      <g font-family="Consolas, 'Courier New', monospace" font-size="11" font-weight="700">
+        <rect x="36" y="176" width="70" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="71" y="193" text-anchor="middle" fill="#DC2626">Angular</text>
+
+        <rect x="114" y="176" width="68" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="148" y="193" text-anchor="middle" fill="#15803D">Node.js</text>
+
+        <rect x="190" y="176" width="66" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="223" y="193" text-anchor="middle" fill="#16A34A">Spring</text>
+
+        <rect x="264" y="176" width="52" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="290" y="193" text-anchor="middle" fill="#B45309">Java</text>
+
+        <rect x="324" y="176" width="48" height="26" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="348" y="193" text-anchor="middle" fill="#4338CA">PHP</text>
+
+        <rect x="380" y="176" width="94" height="26" rx="6" fill="#2563EB"/>
+        <text x="427" y="193" text-anchor="middle" fill="#FFFFFF">MVC &amp; SOA</text>
+      </g>
+    </g>
+
+    <!-- Right Floating Glass Snapshot Card -->
+    <g class="floatPanel" filter="url(#cardShadow)">
+      <rect x="598" y="28" width="248" height="184" rx="14" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" stroke-width="1.2"/>
+      <rect x="598" y="28" width="248" height="34" rx="14" fill="#F1F5F9"/>
+      <rect x="598" y="48" width="248" height="14" fill="#F1F5F9"/>
+      <line x1="598" y1="62" x2="846" y2="62" stroke="#E2E8F0" stroke-width="1"/>
+
+      <!-- Crisp Terminal Window Dots & Header -->
+      <circle cx="616" cy="45" r="4" fill="#EF4444"/>
+      <circle cx="630" cy="45" r="4" fill="#F59E0B"/>
+      <circle cx="644" cy="45" r="4" fill="#10B981"/>
+      <text x="830" y="49" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#475569">@2imVinh1809</text>
+
+      <!-- Clean SVG Vector Icons + Recruiter Snapshot Rows -->
+      <!-- Row 1: Focus -->
+      <path d="M 618 82 L 613 87 L 618 92 M 626 82 L 631 87 L 626 92" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="642" y="85" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B">SPECIALIZATION</text>
+      <text x="642" y="99" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Full-Stack Web Engineering</text>
+
+      <!-- Row 2: Architecture -->
+      <path d="M 614 123 L 622 118 L 630 123 L 622 128 Z M 614 129 L 622 134 L 630 129" fill="none" stroke="#EA580C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="642" y="123" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B">ARCHITECTURE</text>
+      <text x="642" y="137" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">MVC Pattern &amp; SOA Services</text>
+
+      <!-- Row 3: Major -->
+      <rect x="614" y="156" width="16" height="13" rx="2" fill="none" stroke="#0EA5E9" stroke-width="1.7"/>
+      <line x1="614" y1="161" x2="630" y2="161" stroke="#0EA5E9" stroke-width="1.5"/>
+      <text x="642" y="160" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#64748B">DEGREE TRACK</text>
+      <text x="642" y="174" font-family="'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F172A">Software Engineering</text>
+
+      <!-- Bottom Verified Badge -->
+      <rect x="614" y="186" width="216" height="18" rx="5" fill="#EFF6FF"/>
+      <text x="722" y="198.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#2563EB">READY FOR TECHNICAL INTERVIEWS</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="876" height="236" rx="18" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+</svg>
