@@ -74,7 +74,7 @@
     <rect x="20" y="64" width="201" height="84" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
     <rect x="20" y="64" width="5" height="84" rx="2.5" fill="#2563EB"/>
     <text x="38" y="86" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#64748B">TOTAL COMMITS</text>
-    <text x="38" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">51</text>
+    <text x="38" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">52</text>
     <text x="38" y="137" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#2563EB">All-time code pushes</text>
   </g>
 
@@ -83,7 +83,7 @@
     <rect x="233" y="64" width="201" height="84" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
     <rect x="233" y="64" width="5" height="84" rx="2.5" fill="#0EA5E9"/>
     <text x="251" y="86" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#64748B">CONTRIBUTIONS</text>
-    <text x="251" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">56</text>
+    <text x="251" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">57</text>
     <text x="251" y="137" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#0284C7">Peak: 13 actions / day</text>
   </g>
 
@@ -92,8 +92,8 @@
     <rect x="446" y="64" width="201" height="84" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
     <rect x="446" y="64" width="5" height="84" rx="2.5" fill="#10B981"/>
     <text x="464" y="86" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#64748B">ACTIVE REPOSITORIES</text>
-    <text x="464" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">7</text>
-    <text x="464" y="137" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#059669">3 Own • 4 Team Collab</text>
+    <text x="464" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">6</text>
+    <text x="464" y="137" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#059669">2 Own • 4 Team Collab</text>
   </g>
 
   <!-- KPI 4: Pull Requests -->
@@ -122,9 +122,9 @@
     <line x1="38" y1="220" x2="548" y2="220" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4"/>
 
     <!-- Smooth Area & Animated Curve -->
-    <path d="M 44.0,316.0 C 66.3,316.0 66.3,316.0 88.7,316.0 C 111.1,316.0 111.1,316.0 133.5,316.0 C 155.8,316.0 155.8,316.0 178.2,316.0 C 200.6,316.0 200.6,316.0 222.9,316.0 C 245.2,316.0 245.2,220.0 267.6,220.0 C 290.0,220.0 290.0,316.0 312.4,316.0 C 334.8,316.0 334.8,316.0 357.1,316.0 C 379.5,316.0 379.5,316.0 401.8,316.0 C 424.1,316.0 424.1,307.3 446.5,307.3 C 468.9,307.3 468.9,316.0 491.3,316.0 C 513.6,316.0 513.6,259.3 536.0,259.3 L 536.0,316 L 44.0,316 Z" fill="url(#curveFill)"/>
-    <path d="M 44.0,316.0 C 66.3,316.0 66.3,316.0 88.7,316.0 C 111.1,316.0 111.1,316.0 133.5,316.0 C 155.8,316.0 155.8,316.0 178.2,316.0 C 200.6,316.0 200.6,316.0 222.9,316.0 C 245.2,316.0 245.2,220.0 267.6,220.0 C 290.0,220.0 290.0,316.0 312.4,316.0 C 334.8,316.0 334.8,316.0 357.1,316.0 C 379.5,316.0 379.5,316.0 401.8,316.0 C 424.1,316.0 424.1,307.3 446.5,307.3 C 468.9,307.3 468.9,316.0 491.3,316.0 C 513.6,316.0 513.6,259.3 536.0,259.3" fill="none" stroke="url(#curveGrad)" stroke-width="3" stroke-linecap="round" class="drawCurve"/>
-    <circle cx="44.0" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="44.0" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">JAN</text><circle cx="88.7" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="88.7" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">FEB</text><circle cx="133.5" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="133.5" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">MAR</text><circle cx="178.2" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="178.2" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">APR</text><circle cx="222.9" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="222.9" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">MAY</text><circle cx="267.6" cy="220.0" r="4.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.5"/><text x="267.6" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">JUN</text><circle cx="312.4" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="312.4" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">JUL</text><circle cx="357.1" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="357.1" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">AUG</text><circle cx="401.8" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="401.8" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">SEP</text><circle cx="446.5" cy="307.3" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/><text x="446.5" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">OCT</text><circle cx="491.3" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="491.3" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">NOV</text><circle cx="536.0" cy="259.3" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/><text x="536.0" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">DEC</text>
+    <path d="M 44.0,316.0 C 66.3,316.0 66.3,316.0 88.7,316.0 C 111.1,316.0 111.1,316.0 133.5,316.0 C 155.8,316.0 155.8,316.0 178.2,316.0 C 200.6,316.0 200.6,316.0 222.9,316.0 C 245.2,316.0 245.2,220.0 267.6,220.0 C 290.0,220.0 290.0,316.0 312.4,316.0 C 334.8,316.0 334.8,316.0 357.1,316.0 C 379.5,316.0 379.5,316.0 401.8,316.0 C 424.1,316.0 424.1,307.3 446.5,307.3 C 468.9,307.3 468.9,316.0 491.3,316.0 C 513.6,316.0 513.6,254.9 536.0,254.9 L 536.0,316 L 44.0,316 Z" fill="url(#curveFill)"/>
+    <path d="M 44.0,316.0 C 66.3,316.0 66.3,316.0 88.7,316.0 C 111.1,316.0 111.1,316.0 133.5,316.0 C 155.8,316.0 155.8,316.0 178.2,316.0 C 200.6,316.0 200.6,316.0 222.9,316.0 C 245.2,316.0 245.2,220.0 267.6,220.0 C 290.0,220.0 290.0,316.0 312.4,316.0 C 334.8,316.0 334.8,316.0 357.1,316.0 C 379.5,316.0 379.5,316.0 401.8,316.0 C 424.1,316.0 424.1,307.3 446.5,307.3 C 468.9,307.3 468.9,316.0 491.3,316.0 C 513.6,316.0 513.6,254.9 536.0,254.9" fill="none" stroke="url(#curveGrad)" stroke-width="3" stroke-linecap="round" class="drawCurve"/>
+    <circle cx="44.0" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="44.0" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">JAN</text><circle cx="88.7" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="88.7" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">FEB</text><circle cx="133.5" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="133.5" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">MAR</text><circle cx="178.2" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="178.2" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">APR</text><circle cx="222.9" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="222.9" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">MAY</text><circle cx="267.6" cy="220.0" r="4.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.5"/><text x="267.6" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">JUN</text><circle cx="312.4" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="312.4" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">JUL</text><circle cx="357.1" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="357.1" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">AUG</text><circle cx="401.8" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="401.8" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">SEP</text><circle cx="446.5" cy="307.3" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/><text x="446.5" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">OCT</text><circle cx="491.3" cy="316.0" r="2.5" fill="#CBD5E1" stroke="#FFFFFF" stroke-width="1.5"/><text x="491.3" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">NOV</text><circle cx="536.0" cy="254.9" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/><text x="536.0" y="335" text-anchor="middle" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#64748B">DEC</text>
   </g>
 
   <!-- ROW 2 RIGHT: REPOSITORY & COLLABORATION BREAKDOWN -->
@@ -136,19 +136,19 @@
 
     <g font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">
       <text x="604" y="214" fill="#475569">Public Repositories</text>
-      <text x="840" y="214" text-anchor="end" font-weight="700" fill="#0F172A">6 / 7</text>
+      <text x="840" y="214" text-anchor="end" font-weight="700" fill="#0F172A">6 / 6</text>
       <rect x="604" y="220" width="236" height="7" rx="3.5" fill="#F1F5F9"/>
-      <rect x="604" y="220" width="202" height="7" rx="3.5" fill="#2563EB" class="barAnim"/>
+      <rect x="604" y="220" width="236" height="7" rx="3.5" fill="#2563EB" class="barAnim"/>
 
       <text x="604" y="248" fill="#475569">Team Collaborations</text>
-      <text x="840" y="248" text-anchor="end" font-weight="700" fill="#0F172A">4 / 7</text>
+      <text x="840" y="248" text-anchor="end" font-weight="700" fill="#0F172A">4 / 6</text>
       <rect x="604" y="254" width="236" height="7" rx="3.5" fill="#F1F5F9"/>
-      <rect x="604" y="254" width="134" height="7" rx="3.5" fill="#10B981" class="barAnim"/>
+      <rect x="604" y="254" width="157" height="7" rx="3.5" fill="#10B981" class="barAnim"/>
 
       <text x="604" y="282" fill="#475569">Owned Repositories</text>
-      <text x="840" y="282" text-anchor="end" font-weight="700" fill="#0F172A">3 (1 Private)</text>
+      <text x="840" y="282" text-anchor="end" font-weight="700" fill="#0F172A">2 (0 Private)</text>
       <rect x="604" y="288" width="236" height="7" rx="3.5" fill="#F1F5F9"/>
-      <rect x="604" y="288" width="101" height="7" rx="3.5" fill="#EA580C" class="barAnim"/>
+      <rect x="604" y="288" width="78" height="7" rx="3.5" fill="#EA580C" class="barAnim"/>
     </g>
 
     <rect x="604" y="312" width="236" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
