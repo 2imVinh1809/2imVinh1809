@@ -92,8 +92,8 @@
     <rect x="446" y="64" width="201" height="84" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
     <rect x="446" y="64" width="5" height="84" rx="2.5" fill="#10B981"/>
     <text x="464" y="86" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#64748B">ACTIVE REPOSITORIES</text>
-    <text x="464" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">6</text>
-    <text x="464" y="137" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#059669">2 Own • 4 Team Collab</text>
+    <text x="464" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">7</text>
+    <text x="464" y="137" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#059669">2 Own • 5 Team Collab</text>
   </g>
 
   <!-- KPI 4: Pull Requests -->
@@ -102,7 +102,7 @@
     <rect x="659" y="64" width="5" height="84" rx="2.5" fill="#EA580C"/>
     <text x="677" y="86" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#64748B">PULL REQUESTS</text>
     <text x="677" y="120" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" fill="#0F172A">2</text>
-    <text x="677" y="137" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#EA580C">Contributed to 6 repos</text>
+    <text x="677" y="137" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#EA580C">Contributed to 7 repos</text>
   </g>
 
   <!-- ROW 2 LEFT: 12-MONTH CONTRIBUTION VELOCITY CHART -->
@@ -136,19 +136,19 @@
 
     <g font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600">
       <text x="604" y="214" fill="#475569">Public Repositories</text>
-      <text x="840" y="214" text-anchor="end" font-weight="700" fill="#0F172A">6 / 6</text>
+      <text x="840" y="214" text-anchor="end" font-weight="700" fill="#0F172A">7 / 7</text>
       <rect x="604" y="220" width="236" height="7" rx="3.5" fill="#F1F5F9"/>
       <rect x="604" y="220" width="236" height="7" rx="3.5" fill="#2563EB" class="barAnim"/>
 
       <text x="604" y="248" fill="#475569">Team Collaborations</text>
-      <text x="840" y="248" text-anchor="end" font-weight="700" fill="#0F172A">4 / 6</text>
+      <text x="840" y="248" text-anchor="end" font-weight="700" fill="#0F172A">5 / 7</text>
       <rect x="604" y="254" width="236" height="7" rx="3.5" fill="#F1F5F9"/>
-      <rect x="604" y="254" width="157" height="7" rx="3.5" fill="#10B981" class="barAnim"/>
+      <rect x="604" y="254" width="168" height="7" rx="3.5" fill="#10B981" class="barAnim"/>
 
       <text x="604" y="282" fill="#475569">Owned Repositories</text>
       <text x="840" y="282" text-anchor="end" font-weight="700" fill="#0F172A">2 (0 Private)</text>
       <rect x="604" y="288" width="236" height="7" rx="3.5" fill="#F1F5F9"/>
-      <rect x="604" y="288" width="78" height="7" rx="3.5" fill="#EA580C" class="barAnim"/>
+      <rect x="604" y="288" width="67" height="7" rx="3.5" fill="#EA580C" class="barAnim"/>
     </g>
 
     <rect x="604" y="312" width="236" height="26" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
